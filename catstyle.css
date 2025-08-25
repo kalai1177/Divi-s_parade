@@ -1,0 +1,231 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main-big-container{
+    width: 100%;
+    height: 1000px;
+    background-color: silver;
+}
+.navbar1{
+    width: 100%;
+    height: 60px;
+    /* backdrop-filter: blur(1px); */
+    /* background-image: url(./home\ bg6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+    border-radius: 10px;
+    /* position: relative; */
+    position: fixed;
+    z-index: 10;
+}
+.heading{
+    width: 300px;
+    height: 60px;
+    /* background-color: aliceblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.divi{
+    color: transparent;
+    background: linear-gradient(to right, silver,gold);
+    background-clip: text;
+    font-size: 25px;
+}
+.search-bar{
+    width: 300px;
+    height: 60px;
+    /* background-color: aquamarine; */
+    align-items: center;
+    display: flex;
+}
+.search{
+    width: 200px;
+    height: 30px;
+    border-radius: 20px;
+    /* border: none; */
+    text-align: center;
+}
+.nav-icons{
+    width: 100px;
+    height: 60px;
+    /* background-color: violet; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 20px;
+}
+.sub-navbar1{
+    /* position: absolute; */
+    /* top: 60px; */
+    width: 650px;
+    height: 60px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* backdrop-filter: blur(2px); */
+    /* position: fixed; */
+}
+.sub-navbar1 a{
+    text-decoration: none;
+    color: transparent;
+    background: linear-gradient(to top right,tomato,blue);
+    background-clip: text;
+}
+.sign-in{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(to left bottom, tomato,blue);
+}
+.input-check1{
+    display: none;
+}
+.input-check2{
+    display: none;
+}
+
+/*********category page************************/
+
+.category-nav-icons{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: tan;
+}
+.category-nav-div1{
+    width: 100px;
+    height: 150px;
+    /* border-radius: 50%; */
+    background-color: yellowgreen;
+    text-align: center;
+}
+.cat-nav-imgs{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.cat-kurti-div{
+    width: 100%;
+    height: 600px;
+    background-color:rgb(216, 182, 216) ;
+}
+.cat-kurti-imgs-div1{
+    width: 100%;
+    height: 300px;
+    border: 1px solid;
+    display: flex;
+    justify-content: space-evenly;
+}
+.cat-kurti-imgs{
+    width: 270px;
+    height: 280px;
+    border: 1px solid;
+    box-shadow: 0 0 15px grey;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 300px) and (max-width: 580px){
+    .main-big-container{
+        width: 100%;
+        height: fit-content;
+        flex-direction: column;
+
+    }
+    .navbar1{
+        width: 100%;
+        position: relative;
+    }
+    .sub-navbar1{
+        position: absolute;
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        left: -100%;
+        top: 60px;
+        background-color: tan;
+        z-index: 10;
+    }
+    .input-check2{
+        display: block;
+        font-size: 15px;
+        margin-left: 10px;
+        color: silver;
+    }
+    .input-check1:checked ~ .sub-navbar1{
+        left: 0%;
+    }
+
+    .heading{
+    width: 150px;
+    flex-direction: column;
+    gap: 5px;
+    }
+    .logo{
+    width: 30px;
+    height: 30px;
+    }
+    .divi{
+    font-size: 10px;
+    }
+    .search-bar{
+    width: 100px;
+    height: 60px;
+    /* background-color: aquamarine; */
+    align-items: center;
+    display: flex;
+    }
+    .search{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    font-size: 10px;
+    }
+    .nav-icons{
+    width: 100px;
+    height: 60px;
+    font-size: 15px;
+    }
+
+    .category-nav-icons{
+        width: 100%;
+    }
+    .category-nav-div1{
+        width: 100%;
+    }
+    .cat-nav-imgs{
+        width: 60px;
+        height: 60px;
+    }
+}
